@@ -1,0 +1,592 @@
+/* ========================================
+   RPSG CAREERS PAGE - PREMIUM CORPORATE DESIGN
+   Inspired by Apple, Tata, Aditya Birla
+   ======================================== */
+
+/* 1. HERO SECTION - Premium Editorial */
+.careers-hero {
+    position: relative;
+    height: 100vh;
+    margin-top: 73px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.careers-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.careers-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5));
+}
+
+.careers-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    max-width: 900px;
+    padding: 0 var(--space-xl);
+}
+
+.careers-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: var(--space-lg);
+    letter-spacing: -1px;
+}
+
+.careers-hero-subtitle {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.5;
+    opacity: 0.95;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.scroll-cue {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: bounce 2s infinite;
+}
+
+.scroll-cue svg {
+    width: 32px;
+    height: 32px;
+    color: white;
+    opacity: 0.8;
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    40% {
+        transform: translateX(-50%) translateY(-10px);
+    }
+
+    60% {
+        transform: translateX(-50%) translateY(-5px);
+    }
+}
+
+/* 2. WORK CULTURE STATEMENT - Editorial Narrative */
+.culture-statement {
+    padding: var(--space-5xl) var(--space-xl);
+    background: white;
+}
+
+.culture-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-5xl);
+    align-items: center;
+}
+
+.culture-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: var(--space-xl);
+    color: var(--text-main);
+}
+
+.culture-description {
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--text-muted);
+    margin-bottom: var(--space-lg);
+}
+
+.culture-image {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* 3. CAREER SEARCH - Clean Interface */
+.career-search-section {
+    padding: var(--space-5xl) var(--space-xl);
+    background: #fafafa;
+}
+
+.search-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.search-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: var(--space-md);
+    color: var(--text-main);
+}
+
+.search-subtitle {
+    font-size: 18px;
+    color: var(--text-muted);
+    margin-bottom: var(--space-4xl);
+    line-height: 1.6;
+}
+
+.search-interface {
+    background: white;
+    padding: var(--space-xl);
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.search-main-input {
+    width: 100%;
+    padding: var(--space-lg);
+    font-size: 18px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: var(--space-lg);
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-main-input:focus {
+    border-color: var(--accent);
+}
+
+.search-filters {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+.search-filter {
+    padding: var(--space-md);
+    font-size: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-filter:hover,
+.search-filter:focus {
+    border-color: var(--accent);
+}
+
+.search-submit-btn {
+    width: 100%;
+    padding: var(--space-lg);
+    font-size: 18px;
+    font-weight: 600;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.search-submit-btn:hover {
+    background: var(--accent-hover);
+}
+
+/* 4. WORK TILES - Visual Story */
+.work-tiles-section {
+    padding: 0;
+}
+
+.work-tiles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.work-tile {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.work-tile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.work-tile:hover .work-tile-image {
+    transform: scale(1.05);
+}
+
+.work-tile-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: var(--space-4xl);
+    color: white;
+}
+
+.work-tile-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+}
+
+.work-tile-subtitle {
+    font-size: 18px;
+    opacity: 0.95;
+    line-height: 1.5;
+}
+
+/* 5. WHY RPSG - Premium Statement */
+.why-rpsg-section {
+    padding: var(--space-5xl) var(--space-xl);
+    background: white;
+}
+
+.why-rpsg-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-5xl);
+    align-items: center;
+}
+
+.why-rpsg-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: var(--space-4xl);
+    color: var(--text-main);
+}
+
+.why-rpsg-points {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}
+
+.why-point p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--text-main);
+    padding-left: var(--space-lg);
+    border-left: 4px solid var(--accent);
+}
+
+.why-rpsg-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* 6. FEATURED ROLES - Horizontal Slider */
+.featured-roles-section {
+    padding: var(--space-5xl) var(--space-xl);
+    background: #fafafa;
+}
+
+.featured-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.featured-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: var(--space-4xl);
+    text-align: center;
+    color: var(--text-main);
+}
+
+.roles-slider {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-lg);
+}
+
+.role-card {
+    background: white;
+    padding: var(--space-xl);
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.role-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.role-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+    color: var(--text-main);
+}
+
+.role-business {
+    font-size: 14px;
+    color: var(--accent);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: var(--space-xs);
+}
+
+.role-location {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: var(--space-lg);
+}
+
+.role-apply-btn {
+    display: inline-block;
+    padding: var(--space-sm) var(--space-lg);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.role-apply-btn:hover {
+    background: var(--accent);
+    color: white;
+}
+
+/* 7. EMPLOYEE STORIES - Editorial Testimonials */
+.employee-stories-section {
+    padding: var(--space-5xl) var(--space-xl);
+    background: white;
+}
+
+.stories-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4xl);
+}
+
+.story-card {
+    position: relative;
+    height: 500px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.story-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.story-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: var(--space-4xl);
+    color: white;
+}
+
+.story-quote {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: var(--space-md);
+    font-style: italic;
+}
+
+.story-author {
+    font-size: 16px;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+/* 8. CALL TO ACTION - Premium Closing */
+.careers-cta-section {
+    padding: var(--space-5xl) var(--space-xl);
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: var(--space-md);
+}
+
+.cta-subtitle {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-4xl);
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: var(--space-lg) var(--space-4xl);
+    background: var(--accent);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.cta-button:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(176, 0, 32, 0.3);
+}
+
+/* 9. FOLLOW US BAR - Slim Red Footer */
+.careers-follow-bar {
+    background: var(--accent);
+    padding: var(--space-lg) var(--space-xl);
+}
+
+.follow-bar-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.follow-text {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.follow-icons {
+    display: flex;
+    gap: var(--space-lg);
+}
+
+.follow-icon {
+    width: 24px;
+    height: 24px;
+    color: white;
+    transition: opacity 0.3s;
+}
+
+.follow-icon:hover {
+    opacity: 0.7;
+}
+
+.follow-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+    .careers-hero-title {
+        font-size: 56px;
+    }
+
+    .culture-container,
+    .why-rpsg-container {
+        grid-template-columns: 1fr;
+        gap: var(--space-4xl);
+    }
+
+    .work-tiles-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stories-container {
+        grid-template-columns: 1fr;
+    }
+
+    .search-filters {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .careers-hero-title {
+        font-size: 42px;
+    }
+
+    .careers-hero-subtitle {
+        font-size: 18px;
+    }
+
+    .culture-title,
+    .why-rpsg-title {
+        font-size: 36px;
+    }
+
+    .search-title,
+    .featured-title {
+        font-size: 36px;
+    }
+
+    .cta-title {
+        font-size: 36px;
+    }
+
+    .work-tile-title {
+        font-size: 28px;
+    }
+
+    .follow-bar-container {
+        flex-direction: column;
+        gap: var(--space-md);
+        text-align: center;
+    }
+}

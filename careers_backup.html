@@ -1,0 +1,268 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | RP-Sanjiv Goenka Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="logo.png" alt="RP-Sanjiv Goenka Group" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="has-dropdown">
+                    <a href="about-us.html">About Us</a>
+                    <div class="dropdown">
+                        <a href="about-us.html#legacy">Legacy</a>
+                        <a href="about-us.html#core-values">Core Values</a>
+                        <a href="about-us.html#leadership">Leadership</a>
+                    </div>
+                </li>
+                <li><a href="index.html#businesses">Businesses</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="investors.html">Investors</a></li>
+                <li><a href="media.html">Press</a></li>
+                <li><a href="careers.html" class="active">Careers</a></li>
+            </ul>
+            <div class="header-actions">
+                <a href="mailto:info@rpsg.in" title="Contact Us">
+                    <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                </a>
+                <button class="header-icon" title="Search" style="background:none;border:none;cursor:pointer;"
+                    onclick="alert('Search functionality coming soon!')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="width:20px;height:20px;">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="theme-toggle" title="Toggle Theme" onclick="toggleTheme()">
+                    <svg class="header-icon" id="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="header-icon" id="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" style="display:none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-hero">
+        <div class="page-hero-bg"></div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1>Build Your Legacy</h1>
+            <p>Join a group that empowers you to dream big, innovate, and make a difference.</p>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <h2 class="section-title">Our Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                    </svg>
+                    <h3>Integrity</h3>
+                    <p>We conduct our business with the highest standards of ethics and transparency.</p>
+                </div>
+                <div class="value-card">
+                    <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path
+                            d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3" />
+                    </svg>
+                    <h3>Passion</h3>
+                    <p>We are driven by a relentless pursuit of excellence in everything we do.</p>
+                </div>
+                <div class="value-card">
+                    <svg class="value-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 16v-4" />
+                        <path d="M12 8h.01" />
+                    </svg>
+                    <h3>Innovation</h3>
+                    <p>We embrace change and constantly seek new ways to create value.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: #fafafa;">
+        <div class="container">
+            <div class="life-grid">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80" alt="Life at RPSG"
+                    class="life-img">
+                <div class="life-content">
+                    <h3>Life at RPSG</h3>
+                    <p>At RPSG, we believe that our people are our greatest asset. We foster an environment that
+                        encourages learning, collaboration, and personal growth.</p>
+                    <ul>
+                        <li>Global opportunities across 50+ markets</li>
+                        <li>World-class leadership development programs</li>
+                        <li>Inclusive and diverse work culture</li>
+                        <li>Commitment to employee well-being</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="job-search">
+        <div class="container">
+            <h2 class="section-title" style="color: white; margin-bottom: var(--space-md);">Find Your Next Role</h2>
+            <p>Explore opportunities across our diverse businesses.</p>
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Search by keyword, role, or location...">
+                <button class="search-btn">Search Jobs</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="follow-us">
+        <div class="container">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                        </path>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                        </path>
+                        <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="logo.png" alt="RPSG" class="footer-logo">
+                <p style="margin-bottom: var(--space-md);">
+                    RP-Sanjiv Goenka Group is one of India's leading business conglomerates with a diversified presence
+                    across Power, Carbon Black, IT, FMCG, Media, Retail, and Sports.
+                </p>
+                <p>CESC House, Chowringhee Square, Kolkata - 700001</p>
+            </div>
+            <div class="footer-col">
+                <h4>Businesses</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Power</a></li>
+                    <li><a href="#">Carbon Black</a></li>
+                    <li><a href="#">IT Services</a></li>
+                    <li><a href="#">FMCG</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Investors</h4>
+                <ul class="footer-links">
+                    <li><a href="investors.html">Financial Results</a></li>
+                    <li><a href="investors.html">Annual Reports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>Â© 2024 RP-Sanjiv Goenka Group. All rights reserved.</div>
+            <div style="display: flex; gap: var(--space-md);">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+
+            const lightIcon = document.getElementById('theme-icon-light');
+            const darkIcon = document.getElementById('theme-icon-dark');
+
+            if (newTheme === 'dark') {
+                lightIcon.style.display = 'none';
+                darkIcon.style.display = 'block';
+                document.documentElement.style.setProperty('--bg-page', '#121212');
+                document.documentElement.style.setProperty('--text-main', '#ffffff');
+                document.documentElement.style.setProperty('--card-bg', '#1e1e1e');
+            } else {
+                lightIcon.style.display = 'block';
+                darkIcon.style.display = 'none';
+                document.documentElement.style.setProperty('--bg-page', '#f5f3ef');
+                document.documentElement.style.setProperty('--text-main', '#1a1a1a');
+                document.documentElement.style.setProperty('--card-bg', '#ebe9e5');
+            }
+        }
+    </script>
+
+</body>
+
+</html>
+
+

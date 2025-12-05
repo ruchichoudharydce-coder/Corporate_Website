@@ -1,0 +1,408 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investors | RP-Sanjiv Goenka Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Global Styles (Header/Footer only) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Page Specific Styles (Strictly Isolated) -->
+    <link rel="stylesheet" href="investors.css">
+</head>
+
+<body class="investors-page">
+
+    <!-- Header (Global) -->
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="logo.png" alt="RP-Sanjiv Goenka Group" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="has-dropdown">
+                    <a href="about-us.html">About Us</a>
+                    <div class="dropdown">
+                        <a href="about-us.html#legacy">Legacy</a>
+                        <a href="about-us.html#core-values">Core Values</a>
+                        <a href="about-us.html#leadership">Leadership</a>
+                    </div>
+                </li>
+                <li><a href="index.html#businesses">Businesses</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="investors.html" class="active">Investors</a></li>
+                <li><a href="media.html">Press</a></li>
+                <li><a href="careers.html">Careers</a></li>
+            </ul>
+            <div class="header-actions">
+                <a href="mailto:info@rpsg.in" title="Contact Us">
+                    <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                </a>
+                <button class="header-icon" title="Search" style="background:none;border:none;cursor:pointer;"
+                    onclick="alert('Search functionality coming soon!')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="width:20px;height:20px;">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="theme-toggle" title="Toggle Theme" onclick="toggleTheme()">
+                    <svg class="header-icon" id="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="header-icon" id="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" style="display:none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 1. HERO BANNER -->
+    <section class="inv-hero">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80" alt="RPSG Corporate HQ"
+            class="inv-hero-bg">
+        <div class="inv-hero-overlay"></div>
+        <div class="inv-hero-content">
+            <h1 class="inv-hero-title">RPSG Investor Relations</h1>
+            <p class="inv-hero-tagline">Transparency. Stability. Performance. Long-Term Value.</p>
+        </div>
+    </section>
+
+    <!-- 2. KEY PERFORMANCE SNAPSHOT -->
+    <div class="inv-stats-strip">
+        <div class="inv-container">
+            <div class="inv-stats-grid">
+                <div class="inv-stat-item">
+                    <div class="inv-stat-value">₹32,000 Cr+</div>
+                    <div class="inv-stat-label">Consolidated Revenue</div>
+                </div>
+                <div class="inv-stat-item">
+                    <div class="inv-stat-value">₹4,500 Cr</div>
+                    <div class="inv-stat-label">EBITDA</div>
+                </div>
+                <div class="inv-stat-item">
+                    <div class="inv-stat-value">$7 Billion</div>
+                    <div class="inv-stat-label">Asset Base</div>
+                </div>
+                <div class="inv-stat-item">
+                    <div class="inv-stat-value">50,000+</div>
+                    <div class="inv-stat-label">Employees</div>
+                </div>
+                <div class="inv-stat-item">
+                    <div class="inv-stat-value">AA+</div>
+                    <div class="inv-stat-label">Credit Rating</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. LATEST UPDATES -->
+    <section class="inv-section inv-section-alt">
+        <div class="inv-container">
+            <span class="inv-label">Announcements & Filings</span>
+            <h2 class="inv-title-large">Latest Updates</h2>
+            <div class="inv-updates-grid">
+                <a href="#" class="inv-update-card">
+                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80"
+                        alt="Financial Results" class="inv-update-img">
+                    <div class="inv-update-content">
+                        <div class="inv-update-meta">Financial Results</div>
+                        <h3 class="inv-update-title">Q3 FY2024-25 Financial Results Declared</h3>
+                        <p class="inv-update-desc">Consolidated revenue up by 12% YoY. Strong performance across Power
+                            and Retail sectors.</p>
+                        <div class="inv-update-date">Dec 01, 2024</div>
+                    </div>
+                </a>
+                <a href="#" class="inv-update-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80"
+                        alt="Stock Exchange Filing" class="inv-update-img">
+                    <div class="inv-update-content">
+                        <div class="inv-update-meta">Exchange Filing</div>
+                        <h3 class="inv-update-title">Strategic Acquisition in Renewable Energy</h3>
+                        <p class="inv-update-desc">RPSG Group acquires 100% stake in SolarTech Ventures to boost green
+                            energy portfolio.</p>
+                        <div class="inv-update-date">Nov 28, 2024</div>
+                    </div>
+                </a>
+                <a href="#" class="inv-update-card">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&q=80"
+                        alt="Investor Presentation" class="inv-update-img">
+                    <div class="inv-update-content">
+                        <div class="inv-update-meta">Presentation</div>
+                        <h3 class="inv-update-title">Investor Presentation - November 2024</h3>
+                        <p class="inv-update-desc">Comprehensive overview of group strategy, operational highlights, and
+                            future outlook.</p>
+                        <div class="inv-update-date">Nov 15, 2024</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. REPORTS LIBRARY -->
+    <section class="inv-section">
+        <div class="inv-container">
+            <span class="inv-label">Downloads</span>
+            <h2 class="inv-title-large">Reports Library</h2>
+            <div class="inv-reports-grid">
+                <a href="#" class="inv-report-tile">
+                    <div class="inv-report-info">
+                        <h4>Annual Report 2023-24</h4>
+                        <div class="inv-report-meta">Integrated Report • PDF • 12.5 MB</div>
+                    </div>
+                    <div class="inv-download-btn">
+                        Download
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="inv-report-tile">
+                    <div class="inv-report-info">
+                        <h4>Quarterly Results Q2 FY25</h4>
+                        <div class="inv-report-meta">Financial Statements • PDF • 4.2 MB</div>
+                    </div>
+                    <div class="inv-download-btn">
+                        Download
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="inv-report-tile">
+                    <div class="inv-report-info">
+                        <h4>Sustainability Report 2023</h4>
+                        <div class="inv-report-meta">ESG Performance • PDF • 8.1 MB</div>
+                    </div>
+                    <div class="inv-download-btn">
+                        Download
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="inv-report-tile">
+                    <div class="inv-report-info">
+                        <h4>Corporate Governance Policy</h4>
+                        <div class="inv-report-meta">Policy Document • PDF • 1.5 MB</div>
+                    </div>
+                    <div class="inv-download-btn">
+                        Download
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FINANCIAL HIGHLIGHTS -->
+    <section class="inv-section inv-section-alt">
+        <div class="inv-container">
+            <div class="inv-financials-container">
+                <div>
+                    <span class="inv-label">Performance</span>
+                    <h2 class="inv-title-medium">Consistent Growth</h2>
+                    <p class="inv-subtitle">
+                        Our diversified portfolio ensures resilience and steady value creation across market cycles. We
+                        maintain a strong balance sheet with a focus on operational efficiency and strategic capital
+                        allocation.
+                    </p>
+                </div>
+                <div class="inv-chart-container">
+                    <!-- Placeholder for Chart - Using a clean graphic -->
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80"
+                        alt="Financial Chart" class="inv-chart-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ESG & GOVERNANCE -->
+    <section class="inv-section">
+        <div class="inv-container">
+            <span class="inv-label">Responsibility</span>
+            <h2 class="inv-title-large">ESG & Governance</h2>
+            <div class="inv-esg-grid">
+                <a href="#" class="inv-esg-card">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" alt="Governance"
+                        class="inv-esg-bg">
+                    <div class="inv-esg-overlay">
+                        <h3 class="inv-esg-title">Corporate Governance</h3>
+                        <p class="inv-esg-desc">Upholding the highest standards of integrity, transparency, and
+                            accountability.</p>
+                    </div>
+                </a>
+                <a href="#" class="inv-esg-card">
+                    <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80"
+                        alt="Sustainability" class="inv-esg-bg">
+                    <div class="inv-esg-overlay">
+                        <h3 class="inv-esg-title">Sustainability</h3>
+                        <p class="inv-esg-desc">Committed to a greener future with 45% renewable energy mix and carbon
+                            reduction goals.</p>
+                    </div>
+                </a>
+                <a href="#" class="inv-esg-card">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800&q=80"
+                        alt="Social Impact" class="inv-esg-bg">
+                    <div class="inv-esg-overlay">
+                        <h3 class="inv-esg-title">Social Impact</h3>
+                        <p class="inv-esg-desc">Empowering communities through education, healthcare, and livelihood
+                            initiatives.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. INVESTOR CONTACTS -->
+    <section class="inv-section">
+        <div class="inv-container">
+            <div class="inv-contact-block">
+                <div class="inv-contact-info">
+                    <span class="inv-label" style="color: rgba(255,255,255,0.6);">Get in Touch</span>
+                    <h2 class="inv-contact-name">Investor Relations</h2>
+                    <p class="inv-contact-role">Corporate Office</p>
+
+                    <div class="inv-contact-detail">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        <a href="mailto:investors@rpsg.in">investors@rpsg.in</a>
+                    </div>
+                    <div class="inv-contact-detail">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                            </path>
+                        </svg>
+                        <a href="tel:+913322259000">+91 33 2225 9000</a>
+                    </div>
+                    <div class="inv-contact-detail">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>CESC House, Chowringhee Square, Kolkata</span>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80" alt="RPSG Office"
+                    class="inv-contact-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Global) -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="logo.png" alt="RPSG" class="footer-logo">
+                <p style="margin-bottom: var(--space-md);">
+                    RP-Sanjiv Goenka Group is one of India's leading business conglomerates with a diversified presence
+                    across Power, Carbon Black, IT, FMCG, Media, Retail, and Sports.
+                </p>
+                <p>CESC House, Chowringhee Square, Kolkata - 700001</p>
+            </div>
+            <div class="footer-col">
+                <h4>Businesses</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Power</a></li>
+                    <li><a href="#">Carbon Black</a></li>
+                    <li><a href="#">IT Services</a></li>
+                    <li><a href="#">FMCG</a></li>
+                    <li><a href="#">Retail</a></li>
+                    <li><a href="#">Sports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Investors</h4>
+                <ul class="footer-links">
+                    <li><a href="investors.html">Financial Results</a></li>
+                    <li><a href="investors.html">Annual Reports</a></li>
+                    <li><a href="investors.html">Policies</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="#">Media Center</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>© 2024 RP-Sanjiv Goenka Group. All rights reserved.</div>
+            <div style="display: flex; gap: var(--space-md);">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Theme Toggle (Global Script)
+        function toggleTheme() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+
+            const lightIcon = document.getElementById('theme-icon-light');
+            const darkIcon = document.getElementById('theme-icon-dark');
+
+            if (newTheme === 'dark') {
+                lightIcon.style.display = 'none';
+                darkIcon.style.display = 'block';
+                document.documentElement.style.setProperty('--bg-page', '#121212');
+                document.documentElement.style.setProperty('--text-main', '#ffffff');
+                document.documentElement.style.setProperty('--card-bg', '#1e1e1e');
+            } else {
+                lightIcon.style.display = 'block';
+                darkIcon.style.display = 'none';
+                document.documentElement.style.setProperty('--bg-page', '#f5f3ef');
+                document.documentElement.style.setProperty('--text-main', '#1a1a1a');
+                document.documentElement.style.setProperty('--card-bg', '#ebe9e5');
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RP-Sanjiv Goenka Group | Shaped for Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">`r`n
+    <link rel="stylesheet" href="timeline.css">`r`n <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="logo.png" alt="RP-Sanjiv Goenka Group" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="has-dropdown">
+                    <a href="about-us.html">About Us</a>
+                    <div class="dropdown">
+                        <a href="about-us.html#legacy">Legacy</a>
+                        <a href="about-us.html#core-values">Core Values</a>
+                        <a href="about-us.html#leadership">Leadership</a>
+                    </div>
+                </li>
+                <li><a href="index.html#businesses">Businesses</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="investors.html">Investors</a></li>
+                <li><a href="media.html">Press</a></li>
+                <li><a href="careers.html">Careers</a></li>
+            </ul>
+            <div class="header-actions">
+                <a href="mailto:info@rpsg.in" title="Contact Us">
+                    <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                </a>
+                <button class="header-icon" title="Search" style="background:none;border:none;cursor:pointer;"
+                    onclick="alert('Search functionality coming soon!')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="width:20px;height:20px;">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="theme-toggle" title="Toggle Theme" onclick="toggleTheme()">
+                    <svg class="header-icon" id="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="header-icon" id="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" style="display:none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Carousel -->
+    <div class="hero-section">
+        <div class="hero-slide active">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80" alt="Power"
+                class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-label">POWERING INDIA</div>
+                <h1 class="hero-title">Energizing the Future</h1>
+                <p class="hero-desc">Delivering sustainable power solutions to millions, driving the nation's growth
+                    with efficiency and innovation.</p>
+                <a href="#" class="btn">Explore Power</a>
+            </div>
+        </div>
+        <div class="hero-slide">
+            <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=1920&q=80" alt="Retail"
+                class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-label">RETAIL EXCELLENCE</div>
+                <h1 class="hero-title">Redefining Shopping</h1>
+                <p class="hero-desc">Creating world-class retail experiences that blend convenience, quality, and
+                    luxury.</p>
+                <a href="#" class="btn">Explore Retail</a>
+            </div>
+        </div>
+        <div class="hero-slide">
+            <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=1920&q=80" alt="Sports"
+                class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-label">PASSION FOR SPORTS</div>
+                <h1 class="hero-title">Champions in the Making</h1>
+                <p class="hero-desc">Fostering sporting talent and bringing glory to the nation through world-class
+                    franchises.</p>
+                <a href="#" class="btn">Explore Sports</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Businesses -->
+    <section id="businesses">
+        <div class="container">
+            <div class="section-label">OUR PORTFOLIO</div>
+            <h2 class="section-title">Diversified Excellence</h2>
+            <div class="business-grid">
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=600&q=80" alt="Power"
+                        class="business-bg">
+                    <div class="business-overlay">
+                        <h3 class="business-title">Power</h3>
+                        <p class="business-desc">Lighting up lives across India with sustainable energy solutions.</p>
+                    </div>
+                </div>
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&q=80"
+                        alt="Carbon Black" class="business-bg">
+                    <div class="business-overlay">
+                        <h3 class="business-title">Carbon Black</h3>
+                        <p class="business-desc">Global leaders in carbon black manufacturing and innovation.</p>
+                    </div>
+                </div>
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80" alt="IT Services"
+                        class="business-bg">
+                    <div class="business-overlay">
+                        <h3 class="business-title">IT Services</h3>
+                        <p class="business-desc">Driving digital transformation for global enterprises.</p>
+                    </div>
+                </div>
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=600&q=80" alt="FMCG"
+                        class="business-bg">
+                    <div class="business-overlay">
+                        <h3 class="business-title">FMCG</h3>
+                        <p class="business-desc">Delivering joy and wellness to every household.</p>
+                    </div>
+                </div>
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80" alt="Retail"
+                        class="business-bg">
+                    <div class="business-overlay">
+                        <h3 class="business-title">Retail</h3>
+                        <p class="business-desc">Setting benchmarks in modern retail experiences.</p>
+                    </div>
+                </div>
+                <div class="business-card">
+                    <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600&q=80" alt="Sports"
+                        class="business-bg">
+                    <div class="business-overlay">
+                        <h3 class="business-title">Sports</h3>
+                        <p class="business-desc">Uniting the nation through the spirit of sports.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community -->
+    <section id="community" style="background: white;">
+        <div class="container">
+            <div class="impact-container">
+                <div class="impact-content">
+                    <div class="section-label" style="color: var(--accent);">SOCIAL IMPACT</div>
+                    <h2 class="section-title">Committed to Community</h2>
+                    <p style="font-size: 18px; color: var(--text-muted); margin-bottom: var(--space-xl);">
+                        We believe in growing together. Our CSR initiatives focus on education, healthcare, and
+                        environmental sustainability, touching millions of lives.
+                    </p>
+                    <div class="impact-stats">
+                        <div class="impact-stat-item">
+                            <h4>2M+</h4>
+                            <p>Lives Touched Through CSR</p>
+                        </div>
+                        <div class="impact-stat-item">
+                            <h4>45%</h4>
+                            <p>Renewable Energy Mix</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="impact-image">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80" alt="Community">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Updates -->
+    <section id="press" style="background: var(--card-bg);">
+        <div class="container">
+            <div class="section-label">NEWS & UPDATES</div>
+            <h2 class="section-title">Latest from RPSG</h2>
+
+            <div class="updates-carousel">
+                <div class="update-card">
+                    <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80" alt="News"
+                        class="update-img">
+                    <div class="update-content">
+                        <div class="update-date">December 1, 2024</div>
+                        <h3 class="update-title">RPSG Announces Major Expansion in Renewable Energy Sector</h3>
+                        <a href="#" class="update-link">Read More →</a>
+                    </div>
+                </div>
+                <div class="update-card">
+                    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=400&q=80" alt="News"
+                        class="update-img">
+                    <div class="update-content">
+                        <div class="update-date">November 28, 2024</div>
+                        <h3 class="update-title">Lucknow Super Giants Announces New Players for IPL 2025</h3>
+                        <a href="#" class="update-link">Read More →</a>
+                    </div>
+                </div>
+                <div class="update-card">
+                    <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?w=400&q=80" alt="News"
+                        class="update-img">
+                    <div class="update-content">
+                        <div class="update-date">November 25, 2024</div>
+                        <h3 class="update-title">Spencer's Retail Launches 10 New Stores Across Eastern India</h3>
+                        <a href="#" class="update-link">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy Timeline -->
+    <section id="legacy-timeline" class="timeline-section">
+        <div class="timeline-sticky">
+            <div class="timeline-visuals">
+                <div class="timeline-slide active" data-era="intro"><img src="legacy_intro.png" alt="RPSG Legacy"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="1800s"><img src="legacy_1800s.png" alt="1800s"
+                        class="timeline-bg">
+                </div>
+                <div class="timeline-slide" data-era="1900s"><img src="legacy_1900s.png" alt="1900s"
+                        class="timeline-bg">
+                </div>
+                <div class="timeline-slide" data-era="1947"><img src="legacy_1947.png" alt="1947" class="timeline-bg">
+                </div>
+                <div class="timeline-slide" data-era="1950s"><img src="legacy_1950s.png" alt="1950s"
+                        class="timeline-bg">
+                </div>
+                <div class="timeline-slide" data-era="1960s"><img src="legacy_1960s.png" alt="1960s"
+                        class="timeline-bg">
+                </div>
+                <div class="timeline-slide" data-era="1979"><img src="legacy_1979.png" alt="1979" class="timeline-bg">
+                </div>
+                <div class="timeline-slide" data-era="1980s-early"><img
+                        src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80" alt="1980s"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="1980s-mid"><img
+                        src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1920&q=80" alt="1980s"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="1980s-late"><img
+                        src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1920&q=80" alt="1980s"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="1990s"><img
+                        src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1920&q=80" alt="1990s"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="2000s"><img
+                        src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1920&q=80" alt="2000s"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="2010"><img
+                        src="https://images.unsplash.com/photo-1562774053-701939374585?w=1920&q=80" alt="2010"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="2011"><img
+                        src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=1920&q=80" alt="2011"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="growth"><img
+                        src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1920&q=80" alt="Growth"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="2020"><img
+                        src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1920&q=80" alt="2020"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="2021"><img
+                        src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=1920&q=80" alt="2021"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="2022"><img
+                        src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=1920&q=80" alt="2022"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="2023"><img
+                        src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1920&q=80" alt="2023"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="2025"><img
+                        src="https://images.unsplash.com/photo-1589487391730-58f20eb2c308?w=1920&q=80" alt="2025"
+                        class="timeline-bg"></div>
+                <div class="timeline-slide" data-era="final"><img
+                        src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=1920&q=80" alt="Final"
+                        class="timeline-bg"></div>
+            </div>
+            <div class="timeline-overlay"></div>
+            <div class="timeline-content">
+                <div class="timeline-text active" data-era="intro">
+                    <h2 class="timeline-title">RPSG Group</h2>
+                    <p class="timeline-subtitle">Growing Legacies</p>
+                </div>
+                <div class="timeline-text" data-era="1800s"><span class="timeline-year">Early 1800s</span>
+                    <h3 class="timeline-heading">The Beginning</h3>
+                    <ul class="timeline-points">
+                        <li>Ramdutt Goenka arrives in Kolkata</li>
+                        <li>Jute & tea trading company formed</li>
+                        <li>Pilgrims' shelter near Kalighat</li>
+                    </ul>
+                </div>
+                <div class="timeline-text" data-era="1900s"><span class="timeline-year">1900s</span>
+                    <h3 class="timeline-heading">Era of Recognition</h3>
+                    <p class="timeline-desc">Sir Badridas & Sir Hariram Goenka knighted.</p>
+                </div>
+                <div class="timeline-text" data-era="1947"><span class="timeline-year">1947</span>
+                    <h3 class="timeline-heading">Post Independence</h3>
+                    <p class="timeline-desc">Acquisition of Octavius Steel.</p>
+                </div>
+                <div class="timeline-text" data-era="1950s"><span class="timeline-year">1950s</span>
+                    <h3 class="timeline-heading">Leadership Transition</h3>
+                    <ul class="timeline-points">
+                        <li>1951 — Duncan Brothers stake</li>
+                        <li>1957 — K.P. Goenka Chairman</li>
+                    </ul>
+                </div>
+                <div class="timeline-text" data-era="1960s"><span class="timeline-year">1960s</span>
+                    <h3 class="timeline-heading">Industrial Expansion</h3>
+                    <p class="timeline-desc">Textiles, power, cables, carbon black.</p>
+                </div>
+                <div class="timeline-text" data-era="1979"><span class="timeline-year">1979</span>
+                    <h3 class="timeline-heading">A New Chapter</h3>
+                    <p class="timeline-desc">Business split; RPG Enterprises formed.</p>
+                </div>
+                <div class="timeline-text" data-era="1980s-early"><span class="timeline-year">1981</span>
+                    <h3 class="timeline-heading">CEAT Tyres</h3>
+                    <p class="timeline-desc">Entry into automotive sector.</p>
+                </div>
+                <div class="timeline-text" data-era="1980s-mid"><span class="timeline-year">1982-83</span>
+                    <h3 class="timeline-heading">Infrastructure & Pharma</h3>
+                    <ul class="timeline-points">
+                        <li>1982 — KEC International</li>
+                        <li>1983 — Searle India</li>
+                    </ul>
+                </div>
+                <div class="timeline-text" data-era="1980s-late"><span class="timeline-year">1984-89</span>
+                    <h3 class="timeline-heading">Rapid Expansion</h3>
+                    <ul class="timeline-points">
+                        <li>Dunlop, Bayer, HMV</li>
+                        <li>Harrisons, ICIM</li>
+                        <li>CESC, Raychem, Spencer's</li>
+                    </ul>
+                </div>
+                <div class="timeline-text" data-era="1990s"><span class="timeline-year">1990s</span>
+                    <h3 class="timeline-heading">Technology & Retail</h3>
+                    <ul class="timeline-points">
+                        <li>Remington Rand, NPCL</li>
+                        <li>Music World</li>
+                    </ul>
+                </div>
+                <div class="timeline-text" data-era="2000s"><span class="timeline-year">2000s</span>
+                    <h3 class="timeline-heading">New Millennium</h3>
+                    <ul class="timeline-points">
+                        <li>Open Magazine, Au Bon Pain</li>
+                        <li>PCBL Mundra</li>
+                    </ul>
+                </div>
+                <div class="timeline-text" data-era="2010"><span class="timeline-year">2010</span>
+                    <h3 class="timeline-heading">Education</h3>
+                    <p class="timeline-desc">IMI Kolkata & Bhubaneswar.</p>
+                </div>
+                <div class="timeline-text" data-era="2011"><span class="timeline-year">2011</span>
+                    <h3 class="timeline-heading">RPSG Group Founded</h3>
+                    <p class="timeline-desc">RP-Sanjiv Goenka Group established.</p>
+                </div>
+                <div class="timeline-text" data-era="growth"><span class="timeline-year">2011-2019</span>
+                    <h3 class="timeline-heading">Growth Years</h3>
+                    <ul class="timeline-points timeline-points-small">
+                        <li>Renewable Energy</li>
+                        <li>Firstsource, Quest Mall</li>
+                        <li>ATK Football</li>
+                        <li>Too Yumm!, Carvaan</li>
+                        <li>RPSG Ventures</li>
+                        <li>Nature's Basket</li>
+                    </ul>
+                </div>
+                <div class="timeline-text" data-era="2020"><span class="timeline-year">2020</span>
+                    <h3 class="timeline-heading">Mohun Bagan</h3>
+                    <p class="timeline-desc">Majority stake in legendary club.</p>
+                </div>
+                <div class="timeline-text" data-era="2021"><span class="timeline-year">2021</span>
+                    <h3 class="timeline-heading">Lucknow Super Giants</h3>
+                    <p class="timeline-desc">IPL franchise acquisition.</p>
+                </div>
+                <div class="timeline-text" data-era="2022"><span class="timeline-year">2022</span>
+                    <h3 class="timeline-heading">Durban's Super Giants</h3>
+                    <p class="timeline-desc">South African cricket expansion.</p>
+                </div>
+                <div class="timeline-text" data-era="2023"><span class="timeline-year">2023</span>
+                    <h3 class="timeline-heading">Aquapharm</h3>
+                    <p class="timeline-desc">Specialty chemicals acquisition.</p>
+                </div>
+                <div class="timeline-text" data-era="2025"><span class="timeline-year">2025</span>
+                    <h3 class="timeline-heading">Manchester Originals</h3>
+                    <p class="timeline-desc">70% stake in UK cricket franchise.</p>
+                </div>
+                <div class="timeline-text" data-era="final">
+                    <h2 class="timeline-title">RPSG Group</h2>
+                    <p class="timeline-subtitle">A Legacy of Progress</p>
+                </div>
+            </div>
+            <div class="timeline-progress">
+                <div class="timeline-bar">
+                    <div class="timeline-bar-fill"></div>
+                </div>
+                <div class="timeline-eras"><span data-era="intro">Start</span><span data-era="1800s">1800s</span><span
+                        data-era="1900s">1900s</span><span data-era="1979">1979</span><span
+                        data-era="2011">2011</span><span data-era="2025">2025</span></div>
+            </div>
+        </div>
+        <div class="timeline-triggers">
+            <div class="trigger" data-era="intro"></div>
+            <div class="trigger" data-era="1800s"></div>
+            <div class="trigger" data-era="1900s"></div>
+            <div class="trigger" data-era="1947"></div>
+            <div class="trigger" data-era="1950s"></div>
+            <div class="trigger" data-era="1960s"></div>
+            <div class="trigger" data-era="1979"></div>
+            <div class="trigger" data-era="1980s-early"></div>
+            <div class="trigger" data-era="1980s-mid"></div>
+            <div class="trigger" data-era="1980s-late"></div>
+            <div class="trigger" data-era="1990s"></div>
+            <div class="trigger" data-era="2000s"></div>
+            <div class="trigger" data-era="2010"></div>
+            <div class="trigger" data-era="2011"></div>
+            <div class="trigger" data-era="growth"></div>
+            <div class="trigger" data-era="2020"></div>
+            <div class="trigger" data-era="2021"></div>
+            <div class="trigger" data-era="2022"></div>
+            <div class="trigger" data-era="2023"></div>
+            <div class="trigger" data-era="2025"></div>
+            <div class="trigger" data-era="final"></div>
+        </div>
+    </section>
+
+    <!-- Careers -->
+    <section class="careers-section">
+        <div class="container">
+            <div class="careers-container">
+                <div class="careers-content">
+                    <div class="section-label" style="color: var(--accent);">JOIN US</div>
+                    <h2>Shape the Future<br>With RPSG</h2>
+                    <p style="font-size: 18px; opacity: 0.9;">
+                        Be part of a legacy that values talent, innovation, and integrity. We offer a platform to build
+                        meaningful careers.
+                    </p>
+                    <div class="careers-features">
+                        <div class="career-feature">
+                            <h4>Growth</h4>
+                            <p style="font-size: 14px; opacity: 0.8;">Accelerated career paths across industries.</p>
+                        </div>
+                        <div class="career-feature">
+                            <h4>Culture</h4>
+                            <p style="font-size: 14px; opacity: 0.8;">Inclusive, people-first environment.</p>
+                        </div>
+                        <div class="career-feature">
+                            <h4>Learning</h4>
+                            <p style="font-size: 14px; opacity: 0.8;">World-class training programs.</p>
+                        </div>
+                        <div class="career-feature">
+                            <h4>Impact</h4>
+                            <p style="font-size: 14px; opacity: 0.8;">Work that touches millions.</p>
+                        </div>
+                    </div>
+                    <a href="careers.html" class="btn btn-primary" style="margin-top: var(--space-xl);">Explore
+                        Opportunities</a>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80" alt="Careers"
+                        style="border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Follow Us -->
+    <section class="follow-us">
+        <div class="container">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <a href="#" class="social-icon" title="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.5c0-1.379-1.121-2.5-2.5-2.5s-2.5 1.121-2.5 2.5v5.5h-3v-10h3v1.816c.721-1.116 1.983-1.816 3.5-1.816 2.485 0 4.5 2.015 4.5 4.5v5.5z" />
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" title="Twitter">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" title="Facebook">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" title="Instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" title="YouTube">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="logo.png" alt="RPSG" class="footer-logo">
+                <p style="margin-bottom: var(--space-md);">
+                    RP-Sanjiv Goenka Group is one of India's leading business conglomerates with a diversified presence
+                    across Power, Carbon Black, IT, FMCG, Media, Retail, and Sports.
+                </p>
+                <p>CESC House, Chowringhee Square, Kolkata - 700001</p>
+            </div>
+            <div class="footer-col">
+                <h4>Businesses</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Power</a></li>
+                    <li><a href="#">Carbon Black</a></li>
+                    <li><a href="#">IT Services</a></li>
+                    <li><a href="#">FMCG</a></li>
+                    <li><a href="#">Retail</a></li>
+                    <li><a href="#">Sports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Investors</h4>
+                <ul class="footer-links">
+                    <li><a href="investors.html">Financial Results</a></li>
+                    <li><a href="investors.html">Annual Reports</a></li>
+                    <li><a href="investors.html">Policies</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="#">Media Center</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>© 2024 RP-Sanjiv Goenka Group. All rights reserved.</div>
+            <div style="display: flex; gap: var(--space-md);">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Hero Carousel
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.hero-slide');
+
+        function nextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        setInterval(nextSlide, 5000);
+
+        // Theme Toggle
+        function toggleTheme() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+
+            const lightIcon = document.getElementById('theme-icon-light');
+            const darkIcon = document.getElementById('theme-icon-dark');
+
+            if (newTheme === 'dark') {
+                lightIcon.style.display = 'none';
+                darkIcon.style.display = 'block';
+                document.documentElement.style.setProperty('--bg-page', '#121212');
+                document.documentElement.style.setProperty('--text-main', '#ffffff');
+                document.documentElement.style.setProperty('--card-bg', '#1e1e1e');
+            } else {
+                lightIcon.style.display = 'block';
+                darkIcon.style.display = 'none';
+                document.documentElement.style.setProperty('--bg-page', '#f5f3ef');
+                document.documentElement.style.setProperty('--text-main', '#1a1a1a');
+                document.documentElement.style.setProperty('--card-bg', '#ebe9e5');
+            }
+        }
+    </script>
+
+    <script src="timeline.js"></script>`r`n
+</body>
+
+</html>
+
+

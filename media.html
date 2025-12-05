@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsroom & Media | RP-Sanjiv Goenka Group</title>
+    <link rel="stylesheet" href="style.css"> <!-- Base styles -->
+    <link rel="stylesheet" href="media.css"> <!-- Premium Media styles -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="logo.png" alt="RP-Sanjiv Goenka Group" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="has-dropdown">
+                    <a href="about-us.html">About Us</a>
+                    <div class="dropdown">
+                        <a href="about-us.html#legacy">Legacy</a>
+                        <a href="about-us.html#core-values">Core Values</a>
+                        <a href="about-us.html#leadership">Leadership</a>
+                    </div>
+                </li>
+                <li><a href="index.html#businesses">Businesses</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="investors.html">Investors</a></li>
+                <li><a href="media.html" class="active">Press</a></li>
+                <li><a href="careers.html">Careers</a></li>
+            </ul>
+            <div class="header-actions">
+                <a href="mailto:info@rpsg.in" title="Contact Us">
+                    <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                </a>
+                <button class="header-icon" title="Search" style="background:none;border:none;cursor:pointer;"
+                    onclick="alert('Search functionality coming soon!')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="width:20px;height:20px;">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 1. HERO BANNER (Tata.com Style) -->
+    <section class="media-hero">
+        <!-- Updated Hero Image: Corporate/Newsroom Style -->
+        <div class="media-hero-bg"
+            style="background-image: url('https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=1920&q=80');">
+        </div>
+        <div class="media-hero-overlay"></div>
+        <div class="media-hero-content">
+            <span class="hero-tag">NEWSROOM</span>
+            <h1 class="media-hero-title">Stories of <br>Impact & Innovation</h1>
+            <p class="media-hero-sub">Discover how RPSG is shaping the future across industries and communities.</p>
+            <div class="hero-actions">
+                <a href="#latest-news" class="media-hero-cta">Read Latest Stories</a>
+                <a href="#" class="media-hero-link">Watch Corporate Film <span class="play-icon-small">▶</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. FILTER BAR (Sticky) -->
+    <div class="filter-bar-container" id="filter-bar">
+        <div class="filter-bar">
+            <button class="filter-tab active" data-filter="all">All Stories</button>
+            <button class="filter-tab" data-filter="press">Press Releases</button>
+            <button class="filter-tab" data-filter="coverage">In the News</button>
+            <button class="filter-tab" data-filter="voices">Leadership Voices</button>
+            <button class="filter-tab" data-filter="multimedia">Multimedia</button>
+        </div>
+    </div>
+
+    <!-- 3. FEATURED HIGHLIGHT -->
+    <section class="featured-news">
+        <div class="featured-container">
+            <div class="featured-image"
+                style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1600&q=80');">
+            </div>
+            <div class="featured-content">
+                <span class="news-badge">Featured Announcement</span>
+                <h2 class="featured-title">RPSG Group Announces Strategic Expansion in Renewable Energy Sector</h2>
+                <p class="featured-excerpt">A major step towards a sustainable future, targeting 500MW new capacity by
+                    2025.</p>
+                <a href="#" class="read-more-btn">Read Full Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CONTENT GRID -->
+    <section class="news-grid-section" id="latest-news">
+        <div class="news-grid">
+            <!-- Item 1 -->
+            <div class="news-card" data-category="press">
+                <div class="news-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80');">
+                </div>
+                <div class="news-body">
+                    <div class="news-meta">
+                        <span class="news-date">Oct 24, 2024</span>
+                        <span class="news-type">Press Release</span>
+                    </div>
+                    <h3 class="news-title">CESC Limited Reports Strong Q2 Growth</h3>
+                    <p class="news-excerpt">Quarterly financial results show robust performance across all operational
+                        metrics.</p>
+                    <a href="#" class="news-link">Read more</a>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="news-card" data-category="coverage">
+                <div class="news-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80');">
+                </div>
+                <div class="news-body">
+                    <div class="news-meta">
+                        <span class="news-date">Oct 15, 2024</span>
+                        <span class="news-type">Media Coverage</span>
+                    </div>
+                    <h3 class="news-title">Dr. Sanjiv Goenka on the Future of Retail</h3>
+                    <p class="news-excerpt">In an exclusive interview with CNBC, Chairman discusses the evolving retail
+                        landscape.</p>
+                    <a href="#" class="news-link">Watch Interview</a>
+                </div>
+            </div>
+
+            <!-- Item 3: REPLACED REPORT WITH VOICES -->
+            <div class="news-card" data-category="voices">
+                <div class="news-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80');">
+                </div>
+                <div class="news-body">
+                    <div class="news-meta">
+                        <span class="news-date">Sep 30, 2024</span>
+                        <span class="news-type">Leadership</span>
+                    </div>
+                    <h3 class="news-title">"Innovation is the heartbeat of our growth."</h3>
+                    <p class="news-excerpt">An op-ed by our CTO on embracing digital transformation.</p>
+                    <a href="#" class="news-link">Read Opinion</a>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="news-card" data-category="multimedia">
+                <div class="news-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80');">
+                    <div class="play-icon">▶</div>
+                </div>
+                <div class="news-body">
+                    <div class="news-meta">
+                        <span class="news-date">Sep 10, 2024</span>
+                        <span class="news-type">Video</span>
+                    </div>
+                    <h3 class="news-title">RPSG Sports: Nurturing Champions</h3>
+                    <p class="news-excerpt">A look inside our world-class sports academies and training facilities.</p>
+                    <a href="#" class="news-link">Watch Video</a>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="news-card" data-category="press">
+                <div class="news-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80');">
+                </div>
+                <div class="news-body">
+                    <div class="news-meta">
+                        <span class="news-date">Aug 28, 2024</span>
+                        <span class="news-type">Press Release</span>
+                    </div>
+                    <h3 class="news-title">Firstsource Solutions Expands US Operations</h3>
+                    <p class="news-excerpt">New delivery center opened in Texas to support growing client base.</p>
+                    <a href="#" class="news-link">Read more</a>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="news-card" data-category="coverage">
+                <div class="news-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80');">
+                </div>
+                <div class="news-body">
+                    <div class="news-meta">
+                        <span class="news-date">Aug 12, 2024</span>
+                        <span class="news-type">Media Coverage</span>
+                    </div>
+                    <h3 class="news-title">Too Yumm! Launches New Healthy Snacking Range</h3>
+                    <p class="news-excerpt">Economic Times covers the launch of our new multigrain chips line.</p>
+                    <a href="#" class="news-link">Read Article</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. LEADERSHIP VOICES (New Section) -->
+    <section class="voices-section">
+        <div class="voices-container">
+            <div class="voices-header">
+                <h2 class="section-heading">Leadership Voices</h2>
+                <p class="section-sub">Insights and perspectives from our leaders.</p>
+            </div>
+            <div class="voices-grid">
+                <div class="voice-card">
+                    <div class="voice-quote">"Sustainability isn't just a goal; it's the foundation of our future
+                        business strategy."</div>
+                    <div class="voice-author">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&q=80" alt="Leader"
+                            class="voice-avatar">
+                        <div class="voice-details">
+                            <h4>Dr. Sanjiv Goenka</h4>
+                            <span>Chairman</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="voice-card">
+                    <div class="voice-quote">"Our digital-first approach is transforming how we connect with millions of
+                        consumers daily."</div>
+                    <div class="voice-author">
+                        <img src="https://images.unsplash.com/photo-1573496359-5eeb5a6321ed?w=200&q=80" alt="Leader"
+                            class="voice-avatar">
+                        <div class="voice-details">
+                            <h4>Shashwat Goenka</h4>
+                            <span>Vice Chairman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SOCIAL HUB (New Section) -->
+    <section class="social-hub-section">
+        <div class="social-header">
+            <h2 class="section-heading">Social Hub</h2>
+            <a href="#" class="social-link">Follow @RPSGGroup</a>
+        </div>
+        <div class="social-grid">
+            <div class="social-card linkedin">
+                <div class="social-icon">in</div>
+                <p class="social-text">Proud to announce that RPSG has been recognized as a Great Place to Work for the
+                    5th consecutive year! #RPSG #GreatPlaceToWork</p>
+                <span class="social-date">2 days ago</span>
+            </div>
+            <div class="social-card twitter">
+                <div class="social-icon">𝕏</div>
+                <p class="social-text">Exciting match yesterday! @LucknowSuperGiants showed incredible spirit. Onwards
+                    and upwards! #IPL2024</p>
+                <span class="social-date">5 hours ago</span>
+            </div>
+            <div class="social-card instagram">
+                <div class="social-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400&q=80');">
+                </div>
+                <div class="social-icon">IG</div>
+                <p class="social-text">Celebrating World Environment Day with a massive plantation drive across all our
+                    units. 🌳</p>
+            </div>
+            <div class="social-card linkedin">
+                <div class="social-icon">in</div>
+                <p class="social-text">Welcoming our new batch of management trainees! The future looks bright. #RPSG
+                    #Careers</p>
+                <span class="social-date">1 week ago</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. NEWSLETTER -->
+    <section class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <h2>Stay Informed</h2>
+                <p>Subscribe to receive the latest press releases and updates directly to your inbox.</p>
+            </div>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                <input type="email" placeholder="Your work email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="logo.png" alt="RPSG" class="footer-logo">
+                <p style="margin-bottom: var(--space-md);">
+                    RP-Sanjiv Goenka Group is one of India's leading business conglomerates with a diversified presence
+                    across Power, Carbon Black, IT, FMCG, Media, Retail, and Sports.
+                </p>
+                <p>CESC House, Chowringhee Square, Kolkata - 700001</p>
+            </div>
+            <div class="footer-col">
+                <h4>Businesses</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Power</a></li>
+                    <li><a href="#">Carbon Black</a></li>
+                    <li><a href="#">IT Services</a></li>
+                    <li><a href="#">FMCG</a></li>
+                    <li><a href="#">Retail</a></li>
+                    <li><a href="#">Sports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Investors</h4>
+                <ul class="footer-links">
+                    <li><a href="investors.html">Financial Results</a></li>
+                    <li><a href="investors.html">Annual Reports</a></li>
+                    <li><a href="investors.html">Policies</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="media.html">Media Center</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>© 2024 RP-Sanjiv Goenka Group. All rights reserved.</div>
+            <div style="display: flex; gap: var(--space-md);">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Filter Logic
+        const tabs = document.querySelectorAll('.filter-tab');
+        const cards = document.querySelectorAll('.news-card');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs
+                tabs.forEach(t => t.classList.remove('active'));
+                // Add active class to clicked tab
+                tab.classList.add('active');
+
+                const filter = tab.getAttribute('data-filter');
+
+                cards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                        setTimeout(() => card.style.opacity = '1', 50);
+                    } else {
+                        card.style.opacity = '0';
+                        setTimeout(() => card.style.display = 'none', 300);
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

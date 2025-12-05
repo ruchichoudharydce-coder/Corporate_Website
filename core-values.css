@@ -1,0 +1,397 @@
+/* ====== Apple-Style Core Values Section ====== */
+/* Fortune 50 Corporate Aesthetic: Refined, Serious, Elegant */
+
+/* Variables */
+:root {
+    --apple-black: #1d1d1f;
+    --apple-gray: #86868b;
+    --apple-light: #f5f5f7;
+    --apple-white: #ffffff;
+    --apple-link: #0066cc;
+}
+
+/* ====== HERO SECTION ====== */
+.values-hero {
+    position: relative;
+    width: 100vw;
+    height: 70vh;
+    min-height: 500px;
+    overflow: hidden;
+    margin-left: calc(-50vw + 50%);
+}
+
+.values-hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    filter: brightness(0.65) contrast(1.05) saturate(0.95);
+}
+
+.values-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.1) 0%,
+            rgba(0, 0, 0, 0.3) 50%,
+            rgba(0, 0, 0, 0.5) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5%;
+}
+
+.values-hero-title {
+    font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    color: var(--apple-white);
+    letter-spacing: -2px;
+    text-shadow: 0 4px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ====== QUOTE ON HERO ====== */
+.values-hero-quote {
+    max-width: 1000px;
+    text-align: center;
+}
+
+.hero-quote-text {
+    font-family: 'Playfair Display', 'SF Pro Display', -apple-system, serif;
+    font-size: 36px;
+    font-weight: 400;
+    font-style: italic;
+    color: #ffffff;
+    line-height: 1.5;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+    margin-bottom: 24px;
+}
+
+.hero-quote-author {
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+/* ====== LEADERSHIP QUOTE ====== */
+.values-quote {
+    background: var(--apple-light);
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.values-quote-text {
+    font-family: 'SF Pro Display', -apple-system, sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--apple-black);
+    max-width: 1000px;
+    margin: 0 auto;
+    line-height: 1.4;
+    letter-spacing: -0.5px;
+}
+
+.values-quote-author {
+    font-family: 'SF Pro Text', -apple-system, sans-serif;
+    font-size: 17px;
+    color: var(--apple-gray);
+    margin-top: 24px;
+    font-weight: 500;
+}
+
+/* ====== VALUES GRID ====== */
+.values-grid-section {
+    position: relative;
+    background: var(--apple-white);
+    padding: 80px 5% 120px;
+    overflow: hidden;
+}
+
+/* Heritage Background Video/Slideshow */
+.values-heritage-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.08;
+    filter: sepia(0.4) blur(2px);
+    overflow: hidden;
+}
+
+.values-heritage-bg img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    animation: heritageFade 21s infinite;
+}
+
+.values-heritage-bg img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.values-heritage-bg img:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.values-heritage-bg img:nth-child(3) {
+    animation-delay: 6s;
+}
+
+.values-heritage-bg img:nth-child(4) {
+    animation-delay: 9s;
+}
+
+.values-heritage-bg img:nth-child(5) {
+    animation-delay: 12s;
+}
+
+.values-heritage-bg img:nth-child(6) {
+    animation-delay: 15s;
+}
+
+.values-heritage-bg img:nth-child(7) {
+    animation-delay: 18s;
+}
+
+@keyframes heritageFade {
+
+    0%,
+    10% {
+        opacity: 0;
+    }
+
+    14%,
+    28% {
+        opacity: 1;
+    }
+
+    32%,
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Dark overlay for readability */
+.values-grid-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.92);
+    z-index: 1;
+}
+
+/* Grid Container */
+.values-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Individual Value Tile */
+.value-tile {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 1 / 1.1;
+    cursor: pointer;
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.value-tile:hover {
+    transform: scale(1.02);
+}
+
+/* Span first tile across 2 columns */
+.value-tile:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+    aspect-ratio: auto;
+}
+
+.value-tile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.value-tile:hover .value-tile-image {
+    transform: scale(1.05);
+}
+
+/* Tile Overlay */
+.value-tile-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 28px;
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.7) 0%,
+            rgba(0, 0, 0, 0.2) 40%,
+            rgba(0, 0, 0, 0) 100%);
+    transition: background 0.4s ease;
+}
+
+.value-tile:hover .value-tile-content {
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.85) 0%,
+            rgba(0, 0, 0, 0.4) 50%,
+            rgba(0, 0, 0, 0.1) 100%);
+}
+
+/* Hover outline */
+.value-tile::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 3px solid transparent;
+    border-radius: 20px;
+    transition: border-color 0.3s ease;
+    pointer-events: none;
+}
+
+.value-tile:hover::after {
+    border-color: var(--apple-white);
+}
+
+/* Value Title */
+.value-tile-title {
+    font-family: 'SF Pro Display', -apple-system, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--apple-white);
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.value-tile:first-child .value-tile-title {
+    font-size: 42px;
+}
+
+.value-tile:hover .value-tile-title {
+    transform: translateY(-8px);
+}
+
+/* Value Description (hidden by default) */
+.value-tile-desc {
+    font-family: 'SF Pro Text', -apple-system, sans-serif;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.5;
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    max-width: 280px;
+}
+
+.value-tile:first-child .value-tile-desc {
+    font-size: 18px;
+    max-width: 400px;
+}
+
+.value-tile:hover .value-tile-desc {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Learn More Link */
+.value-tile-link {
+    font-family: 'SF Pro Text', -apple-system, sans-serif;
+    font-size: 14px;
+    color: var(--apple-link);
+    margin-top: 12px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.4s ease 0.1s, transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.1s;
+}
+
+.value-tile:hover .value-tile-link {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 1200px) {
+    .values-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .value-tile:first-child {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+}
+
+@media (max-width: 900px) {
+    .values-hero-title {
+        font-size: 56px;
+    }
+
+    .values-quote-text {
+        font-size: 24px;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .value-tile:first-child {
+        grid-column: span 2;
+    }
+
+    .value-tile-title {
+        font-size: 22px;
+    }
+
+    .value-tile:first-child .value-tile-title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 600px) {
+    .values-hero {
+        height: 50vh;
+        min-height: 350px;
+    }
+
+    .values-hero-title {
+        font-size: 40px;
+    }
+
+    .values-quote {
+        padding: 60px 5%;
+    }
+
+    .values-quote-text {
+        font-size: 20px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .value-tile:first-child {
+        grid-column: span 1;
+    }
+
+    .value-tile {
+        aspect-ratio: 4 / 3;
+    }
+}
+
+/* Hide heritage background images on About Us page */
+.values-heritage-bg {
+    display: none !important;
+}
+

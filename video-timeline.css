@@ -1,0 +1,169 @@
+/* ====== Video Timeline Header Styles ====== */
+.video-timeline-section {
+    padding: 0;
+}
+
+.video-timeline-header {
+    position: relative;
+    height: 70vh;
+    min-height: 500px;
+    overflow: hidden;
+    background: #0a0a0a;
+}
+
+100% {
+    transform: scale(1.08) translate(-0.5%, -0.5%);
+}
+}
+
+.video-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    pointer-events: none;
+}
+
+.video-content {
+    position: absolute;
+    left: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    color: white;
+}
+
+.video-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+    text-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.video-subtitle {
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+/* Timeline Markers */
+.timeline-markers {
+    position: absolute;
+    bottom: 60px;
+    left: 8%;
+    right: 8%;
+    z-index: 20;
+}
+
+.timeline-line {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.3);
+    margin-bottom: 16px;
+}
+
+.timeline-marker-group {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.timeline-marker-group .marker {
+    transition: color 0.3s, opacity 0.3s;
+    cursor: default;
+}
+
+.timeline-marker-group .marker.active {
+    color: #b00020;
+    opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .video-timeline-header {
+        height: 60vh;
+        min-height: 400px;
+    }
+
+    .video-content {
+        left: 5%;
+        right: 5%;
+    }
+
+    .video-title {
+        font-size: 42px;
+    }
+
+    .video-subtitle {
+        font-size: 14px;
+        letter-spacing: 4px;
+    }
+
+    .timeline-markers {
+        left: 5%;
+        right: 5%;
+        bottom: 40px;
+    }
+
+    .timeline-marker-group {
+        font-size: 10px;
+    }
+}
+
+/* ====== Follow Us Compact Red Bar ====== */
+.follow-us {
+    background: #b00020 !important;
+    color: white !important;
+    padding: 16px 40px !important;
+    text-align: left !important;
+}
+
+.follow-us .container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    max-width: 1400px !important;
+    margin: 0 auto !important;
+}
+
+.follow-us h2 {
+    font-family: 'Inter', -apple-system, sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    margin: 0 !important;
+    letter-spacing: 1px !important;
+}
+
+.follow-us .social-icons {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+    justify-content: flex-end !important;
+}
+
+.follow-us .social-icon {
+    width: 32px !important;
+    height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.15) !important;
+    transition: background 0.3s, transform 0.2s !important;
+    color: white !important;
+}
+
+.follow-us .social-icon:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+    transform: scale(1.1) !important;
+}
+
+.follow-us .social-icon svg {
+    width: 16px !important;
+    height: 16px !important;
+}

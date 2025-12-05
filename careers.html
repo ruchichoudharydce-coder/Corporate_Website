@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | RP-Sanjiv Goenka Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="careers.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="logo.png" alt="RP-Sanjiv Goenka Group" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li class="has-dropdown">
+                    <a href="about-us.html">About Us</a>
+                    <div class="dropdown">
+                        <a href="about-us.html#legacy">Legacy</a>
+                        <a href="about-us.html#core-values">Core Values</a>
+                        <a href="about-us.html#leadership">Leadership</a>
+                    </div>
+                </li>
+                <li><a href="index.html#businesses">Businesses</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="investors.html">Investors</a></li>
+                <li><a href="media.html">Press</a></li>
+                <li><a href="careers.html" class="active">Careers</a></li>
+            </ul>
+            <div class="header-actions">
+                <a href="mailto:info@rpsg.in" title="Contact Us">
+                    <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                </a>
+                <button class="header-icon" title="Search" style="background:none;border:none;cursor:pointer;"
+                    onclick="alert('Search functionality coming soon!')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="width:20px;height:20px;">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="theme-toggle" title="Toggle Theme" onclick="toggleTheme()">
+                    <svg class="header-icon" id="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="header-icon" id="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" style="display:none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 1. HERO SECTION - Premium Editorial -->
+    <div class="careers-hero">
+        <img src="careers_hero_hq.png" alt="RPSG Headquarters" class="careers-hero-image">
+        <div class="careers-hero-overlay"></div>
+        <div class="careers-hero-content">
+            <h1 class="careers-hero-title">Build Your Legacy</h1>
+            <p class="careers-hero-subtitle">Join a group that empowers you to innovate, grow, and make a meaningful
+                impact.</p>
+            <div class="scroll-cue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. WORK CULTURE STATEMENT - Editorial Narrative -->
+    <section class="culture-statement">
+        <div class="culture-container">
+            <div class="culture-text">
+                <h2 class="culture-title">A Workplace That Inspires Excellence</h2>
+                <p class="culture-description">At RPSG, people are at the core of everything we build. Our culture
+                    fosters empowerment, curiosity, creativity, and responsibility. We invest in our people, encourage
+                    bold ideas, and cultivate an environment where careers thrive, leaders emerge, and legacies are
+                    created.</p>
+                <p class="culture-description">From our heritage spanning over two centuries to our vision for the
+                    future, we believe in creating opportunities that matter—for our employees, our communities, and the
+                    world.</p>
+            </div>
+            <div class="culture-image-container">
+                <img src="culture_collaboration.png" alt="RPSG Team Collaboration"
+                    class="culture-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CAREER OPPORTUNITIES - Clean Search -->
+    <section class="career-search-section">
+        <div class="search-container">
+            <h2 class="search-title">Find Your Opportunity</h2>
+            <p class="search-subtitle">Search roles across our diverse businesses — from energy and entertainment to
+                FMCG, technology, retail, sports, and more.</p>
+
+            <div class="search-interface">
+                <input type="text" class="search-main-input" placeholder="Search by role, keyword, or skill">
+                <div class="search-filters">
+                    <select class="search-filter">
+                        <option>Business Segment</option>
+                        <option>Power & Energy</option>
+                        <option>Retail & FMCG</option>
+                        <option>Technology & IT</option>
+                        <option>Media & Entertainment</option>
+                        <option>Sports</option>
+                    </select>
+                    <select class="search-filter">
+                        <option>Location</option>
+                        <option>Kolkata</option>
+                        <option>Mumbai</option>
+                        <option>Delhi</option>
+                        <option>Bangalore</option>
+                        <option>Pune</option>
+                    </select>
+                    <select class="search-filter">
+                        <option>Experience Level</option>
+                        <option>Entry Level</option>
+                        <option>Mid Level</option>
+                        <option>Senior Level</option>
+                        <option>Leadership</option>
+                    </select>
+                </div>
+                <button class="search-submit-btn">Search Opportunities</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. WORK AT RPSG - Visual Story Tiles -->
+    <section class="work-tiles-section">
+        <div class="work-tiles-grid">
+            <!-- Tile A - Culture & People -->
+            <div class="work-tile">
+                <img src="culture_tile_brainstorm.png" alt="Culture That Empowers"
+                    class="work-tile-image">
+                <div class="work-tile-overlay">
+                    <h3 class="work-tile-title">Culture That Empowers</h3>
+                    <p class="work-tile-subtitle">Our people-first philosophy fuels innovation and belonging.</p>
+                </div>
+            </div>
+
+            <!-- Tile B - Growth & Learning -->
+            <div class="work-tile">
+                <img src="growth_tile_training.png" alt="Grow With Us" class="work-tile-image">
+                <div class="work-tile-overlay">
+                    <h3 class="work-tile-title">Grow With Us</h3>
+                    <p class="work-tile-subtitle">Learning, mentorship, and leadership opportunities at every stage.</p>
+                </div>
+            </div>
+
+            <!-- Tile C - Diversity & Inclusion -->
+            <div class="work-tile">
+                <img src="diversity_tile_team.png" alt="Diverse & Inclusive" class="work-tile-image">
+                <div class="work-tile-overlay">
+                    <h3 class="work-tile-title">Diverse & Inclusive</h3>
+                    <p class="work-tile-subtitle">We celebrate perspectives that strengthen our collective impact.</p>
+                </div>
+            </div>
+
+            <!-- Tile D - Impact & Purpose -->
+            <div class="work-tile">
+                <img src="purpose_tile_community.png" alt="Purpose That Drives Us"
+                    class="work-tile-image">
+                <div class="work-tile-overlay">
+                    <h3 class="work-tile-title">Purpose That Drives Us</h3>
+                    <p class="work-tile-subtitle">Work that creates value for society and future generations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. WHY RPSG - Premium Statement -->
+    <section class="why-rpsg-section">
+        <div class="why-rpsg-container">
+            <div class="why-rpsg-content">
+                <h2 class="why-rpsg-title">Why Build Your Career with RPSG?</h2>
+                <div class="why-rpsg-points">
+                    <div class="why-point">
+                        <p>A legacy of over 200 years powered by innovation and resilience.</p>
+                    </div>
+                    <div class="why-point">
+                        <p>Opportunities across diverse sectors and high-impact businesses.</p>
+                    </div>
+                    <div class="why-point">
+                        <p>A culture built on trust, empowerment, ethics, and excellence.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="why-rpsg-image-container">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=90"
+                    alt="RPSG Professional" class="why-rpsg-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FEATURED ROLES - Horizontal Slider -->
+    <section class="featured-roles-section">
+        <div class="featured-container">
+            <h2 class="featured-title">Featured Opportunities</h2>
+            <div class="roles-slider">
+                <div class="role-card">
+                    <h3 class="role-title">Senior Software Engineer</h3>
+                    <p class="role-business">Technology & IT</p>
+                    <p class="role-location">Bangalore, India</p>
+                    <a href="#" class="role-apply-btn">Apply Now</a>
+                </div>
+                <div class="role-card">
+                    <h3 class="role-title">Marketing Manager</h3>
+                    <p class="role-business">Retail & FMCG</p>
+                    <p class="role-location">Mumbai, India</p>
+                    <a href="#" class="role-apply-btn">Apply Now</a>
+                </div>
+                <div class="role-card">
+                    <h3 class="role-title">Financial Analyst</h3>
+                    <p class="role-business">Corporate Finance</p>
+                    <p class="role-location">Kolkata, India</p>
+                    <a href="#" class="role-apply-btn">Apply Now</a>
+                </div>
+                <div class="role-card">
+                    <h3 class="role-title">Sustainability Lead</h3>
+                    <p class="role-business">Power & Energy</p>
+                    <p class="role-location">Delhi, India</p>
+                    <a href="#" class="role-apply-btn">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. EMPLOYEE STORIES - Editorial Testimonials -->
+    <section class="employee-stories-section">
+        <div class="stories-container">
+            <div class="story-card">
+                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=90" alt="Employee Story"
+                    class="story-image">
+                <div class="story-overlay">
+                    <p class="story-quote">"RPSG has given me the space to experiment, grow, and take ownership of ideas
+                        that matter."</p>
+                    <p class="story-author">— Priya Sharma, Product Manager</p>
+                </div>
+            </div>
+            <div class="story-card">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=90" alt="Employee Story"
+                    class="story-image">
+                <div class="story-overlay">
+                    <p class="story-quote">"The culture of innovation and the opportunity to work across diverse
+                        businesses makes every day exciting."</p>
+                    <p class="story-author">— Rahul Mehta, Business Development Lead</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CALL TO ACTION - Premium Closing -->
+    <section class="careers-cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">Your Journey Starts Here</h2>
+            <p class="cta-subtitle">Be part of a group shaping the future across industries, communities, and
+                generations.</p>
+            <a href="#" class="cta-button">Explore Opportunities</a>
+        </div>
+    </section>
+
+    <!-- 9. FOLLOW US BAR - Slim Red Footer -->
+    <section class="careers-follow-bar">
+        <div class="follow-bar-container">
+            <span class="follow-text">Follow Us</span>
+            <div class="follow-icons">
+                <a href="#" class="follow-icon" title="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.5c0-1.379-1.121-2.5-2.5-2.5s-2.5 1.121-2.5 2.5v5.5h-3v-10h3v1.816c.721-1.116 1.983-1.816 3.5-1.816 2.485 0 4.5 2.015 4.5 4.5v5.5z" />
+                    </svg>
+                </a>
+                <a href="#" class="follow-icon" title="Instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                </a>
+                <a href="#" class="follow-icon" title="YouTube">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                    </svg>
+                </a>
+                <a href="#" class="follow-icon" title="X (Twitter)">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="logo.png" alt="RPSG" class="footer-logo">
+                <p style="margin-bottom: var(--space-md);">
+                    RP-Sanjiv Goenka Group is one of India's leading business conglomerates with a diversified presence
+                    across Power, Carbon Black, IT, FMCG, Media, Retail, and Sports.
+                </p>
+                <p>CESC House, Chowringhee Square, Kolkata - 700001</p>
+            </div>
+            <div class="footer-col">
+                <h4>Businesses</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Power</a></li>
+                    <li><a href="#">Carbon Black</a></li>
+                    <li><a href="#">IT Services</a></li>
+                    <li><a href="#">FMCG</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Investors</h4>
+                <ul class="footer-links">
+                    <li><a href="investors.html">Financial Results</a></li>
+                    <li><a href="investors.html">Annual Reports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>© 2024 RP-Sanjiv Goenka Group. All rights reserved.</div>
+            <div style="display: flex; gap: var(--space-md);">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            const currentTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+
+            const lightIcon = document.getElementById('theme-icon-light');
+            const darkIcon = document.getElementById('theme-icon-dark');
+
+            if (newTheme === 'dark') {
+                lightIcon.style.display = 'none';
+                darkIcon.style.display = 'block';
+                document.documentElement.style.setProperty('--bg-page', '#121212');
+                document.documentElement.style.setProperty('--text-main', '#ffffff');
+                document.documentElement.style.setProperty('--card-bg', '#1e1e1e');
+            } else {
+                lightIcon.style.display = 'block';
+                darkIcon.style.display = 'none';
+                document.documentElement.style.setProperty('--bg-page', '#f5f3ef');
+                document.documentElement.style.setProperty('--text-main', '#1a1a1a');
+                document.documentElement.style.setProperty('--card-bg', '#ebe9e5');
+            }
+        }
+    </script>
+
+</body>
+
+</html>
